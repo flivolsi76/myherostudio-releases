@@ -1,22 +1,22 @@
 {
   "release": {
-    "version": "0.14.18",
+    "version": "0.14.20",
     "channel": "stable",
-    "date": "2026-11-19",
-    "notes": "Le finestre (chat, Impostazioni, MyHeroStudio) si ridisegnano dopo una lunga assenza senza ricaricarsi né sfarfallare. Skill e plugin allineati a Claude Code 2.1.326: marketplace aziendali di claude.ai, nomi delle fonti accettati dal CLI, trasloco del profilo più sicuro.",
+    "date": "2026-12-20",
+    "notes": "Dopo lo standby o un'assenza di 5 minuti una domanda chiede se ricaricare le finestre, così non si scrive prima di un'eventuale ricarica. Pannelli Plesk: accesso con email e modalità solo browser.",
     "installer": {
-      "name": "MyHeroStudio-Setup-0.14.18-x64.exe",
-      "url": "https://github.com/flivolsi76/myherostudio-releases/releases/download/v0.14.18/MyHeroStudio-Setup-0.14.18-x64.exe",
-      "sha256": "461357f1db502ed2f2fe4f554cf88559fc5d665c030b639dce6911743c560388",
-      "size": 177266968
+      "name": "MyHeroStudio-Setup-0.14.20-x64.exe",
+      "url": "https://github.com/flivolsi76/myherostudio-releases/releases/download/v0.14.20/MyHeroStudio-Setup-0.14.20-x64.exe",
+      "sha256": "f5e9ac147bd8b9d209ff7ffeec5649522c5b0e504143a5792596c40143b90687",
+      "size": 177204665
     },
     "extension": {
-      "name": "MyHeroStudio-estensione-0.14.18.tar.gz",
-      "url": "https://github.com/flivolsi76/myherostudio-releases/releases/download/v0.14.18/MyHeroStudio-estensione-0.14.18.tar.gz",
-      "sha256": "f709ae08ec775b9821bd6cef11bebdf94724be14b13bda771d6711da45f4bae4",
-      "size": 3889722,
+      "name": "MyHeroStudio-estensione-0.14.20.tar.gz",
+      "url": "https://github.com/flivolsi76/myherostudio-releases/releases/download/v0.14.20/MyHeroStudio-estensione-0.14.20.tar.gz",
+      "sha256": "5c4b06b6b58a36cd151d412085846ab4f7e433772a6a9cadeb8212e18bf4c13f",
+      "size": 3827051,
       "editor": "1.135.06055+0c1ba66edb40"
     }
   },
-  "signature": "vdM20nNdNZhtwx6wZ8q0hcr+pn4NvLh/5Nfxme/ochK8pCYF1RjuKCPoQ9+tklGK1Id27ug+dbwIChsIUTmtCQ=="
+  "signature": "4TznBtfEQ80Oy05BoG/mvAnm4zizT9jYNWYWpjlOojGQG7/7HEDvn91iXlFtZUyiEJ022uYRikYlPQrzGkz2CQ=="
 }
