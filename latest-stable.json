@@ -1,22 +1,22 @@
 {
   "release": {
-    "version": "0.14.20",
+    "version": "0.14.21",
     "channel": "stable",
     "date": "2026-12-20",
-    "notes": "Dopo lo standby o un'assenza di 5 minuti una domanda chiede se ricaricare le finestre, così non si scrive prima di un'eventuale ricarica. Pannelli Plesk: accesso con email e modalità solo browser.",
+    "notes": "Pannelli Plesk e cPanel: le azioni di Claude nel pannello dal browser finiscono nel registro dei server; avvisi più chiari sul livello «mai»; segnalata la password nuova non mostrata; download dal sito senza email.",
     "installer": {
-      "name": "MyHeroStudio-Setup-0.14.20-x64.exe",
-      "url": "https://github.com/flivolsi76/myherostudio-releases/releases/download/v0.14.20/MyHeroStudio-Setup-0.14.20-x64.exe",
-      "sha256": "f5e9ac147bd8b9d209ff7ffeec5649522c5b0e504143a5792596c40143b90687",
-      "size": 177204665
+      "name": "MyHeroStudio-Setup-0.14.21-x64.exe",
+      "url": "https://github.com/flivolsi76/myherostudio-releases/releases/download/v0.14.21/MyHeroStudio-Setup-0.14.21-x64.exe",
+      "sha256": "0d7ebd282495c3d9ee715d84756b3bfb0016d1fdfdcf0e34c32b2e703b1700ba",
+      "size": 177212155
     },
     "extension": {
-      "name": "MyHeroStudio-estensione-0.14.20.tar.gz",
-      "url": "https://github.com/flivolsi76/myherostudio-releases/releases/download/v0.14.20/MyHeroStudio-estensione-0.14.20.tar.gz",
-      "sha256": "5c4b06b6b58a36cd151d412085846ab4f7e433772a6a9cadeb8212e18bf4c13f",
-      "size": 3827051,
+      "name": "MyHeroStudio-estensione-0.14.21.tar.gz",
+      "url": "https://github.com/flivolsi76/myherostudio-releases/releases/download/v0.14.21/MyHeroStudio-estensione-0.14.21.tar.gz",
+      "sha256": "de6a9d61111bab3d93e5e95d81aeeba966a891d0c3d741cb192429981f5b482e",
+      "size": 3837371,
       "editor": "1.135.06055+0c1ba66edb40"
     }
   },
-  "signature": "4TznBtfEQ80Oy05BoG/mvAnm4zizT9jYNWYWpjlOojGQG7/7HEDvn91iXlFtZUyiEJ022uYRikYlPQrzGkz2CQ=="
+  "signature": "k3xm8SO//pAA4CULClx+T+zL9fqfzgac6pB6A/L8hxM0SrOkIAFalukhvDLTXyCejBo0gP+oNJ1/ZhJb7V1OAw=="
 }
