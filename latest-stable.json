@@ -1,22 +1,22 @@
 {
   "release": {
-    "version": "0.14.21",
+    "version": "0.14.22",
     "channel": "stable",
-    "date": "2026-12-20",
-    "notes": "Pannelli Plesk e cPanel: le azioni di Claude nel pannello dal browser finiscono nel registro dei server; avvisi più chiari sul livello «mai»; segnalata la password nuova non mostrata; download dal sito senza email.",
+    "date": "2026-12-23",
+    "notes": "La domanda «ricaricare le finestre?» compare solo dopo lo standby del PC, non più dopo 5 minuti di assenza.",
     "installer": {
-      "name": "MyHeroStudio-Setup-0.14.21-x64.exe",
-      "url": "https://github.com/flivolsi76/myherostudio-releases/releases/download/v0.14.21/MyHeroStudio-Setup-0.14.21-x64.exe",
-      "sha256": "0d7ebd282495c3d9ee715d84756b3bfb0016d1fdfdcf0e34c32b2e703b1700ba",
-      "size": 177212155
+      "name": "MyHeroStudio-Setup-0.14.22-x64.exe",
+      "url": "https://github.com/flivolsi76/myherostudio-releases/releases/download/v0.14.22/MyHeroStudio-Setup-0.14.22-x64.exe",
+      "sha256": "5e56e0b8d18f177d7d1ad6300bffbe1603e4c86e1453ad4d50d91fb3dbbd6bd7",
+      "size": 177311834
     },
     "extension": {
-      "name": "MyHeroStudio-estensione-0.14.21.tar.gz",
-      "url": "https://github.com/flivolsi76/myherostudio-releases/releases/download/v0.14.21/MyHeroStudio-estensione-0.14.21.tar.gz",
-      "sha256": "de6a9d61111bab3d93e5e95d81aeeba966a891d0c3d741cb192429981f5b482e",
-      "size": 3837371,
+      "name": "MyHeroStudio-estensione-0.14.22.tar.gz",
+      "url": "https://github.com/flivolsi76/myherostudio-releases/releases/download/v0.14.22/MyHeroStudio-estensione-0.14.22.tar.gz",
+      "sha256": "586367aa8e47c874932566057882ae3711326dd5cc001113aaa1c8dbb299d939",
+      "size": 3972100,
       "editor": "1.135.06055+0c1ba66edb40"
     }
   },
-  "signature": "k3xm8SO//pAA4CULClx+T+zL9fqfzgac6pB6A/L8hxM0SrOkIAFalukhvDLTXyCejBo0gP+oNJ1/ZhJb7V1OAw=="
+  "signature": "nieLXKH6LTOsbHmrRxgL8xk7GcYP4hsdhoEJXL6WZjIsR8VvuVCsyqLtGtFO/4YoNC9YQndj3MGXHt3twFzECg=="
 }
